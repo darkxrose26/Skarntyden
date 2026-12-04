@@ -1,0 +1,32 @@
+/* Nunito & Knewave Font */
+@import url('https://fonts.googleapis.com/css2?family=Knewave&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+
+:root {
+    --background-color: #ffedcd;
+    --primary-color: #507755;
+    --secondary-color: #891635;
+    --color-light: #ffedcd;
+    --color-dark: #891635;
+
+    /* Sizes */
+    --width-full: 100%;
+    --width-12col: 1275px;
+
+    /* Grid settings */
+    --grid-gap: 16px;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Knewave - Title font
+font-family: "Knewave", system-ui; */
+
+/* Nunito - Header font
+font-family: "Nunito", sans-serif; */
+
+/* Deja Vu Sans - Text font
+font-family: "dejavu-sans", sans-serif; */
