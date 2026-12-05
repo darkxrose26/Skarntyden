@@ -30,3 +30,14 @@ font-family: "Nunito", sans-serif; */
 
 /* Deja Vu Sans - Text font
 font-family: "dejavu-sans", sans-serif; */
+
+body {
+    background-color: var(--background-color);
+}
+
+.container {
+    display: grid;
+    width: var(--width-full);
+    grid-template-rows: auto;
+    gap: var(--grid-gap);
+}
