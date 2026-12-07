@@ -11,7 +11,7 @@
 
     /* Sizes */
     --width-full: 100%;
-    --width-12col: 1275px;
+    --width-12col: 1280px;
 
     /* Grid settings */
     --grid-gap: 16px;
@@ -41,26 +41,86 @@ body {
     display: grid;
     width: var(--width-full);
     grid-template-rows: auto;
-    gap: var(--grid-gap);
 }
 
-.menu {
+/* Navigation */
+.navigation {
+    display: flex;
     width: var(--width-full);
+    justify-content: center;
+    align-items: center;
     background-color: var(--primary-color);
 }
 
-.menu-items {
+.menu-container {
+    width: var(--width-12col);
+}
+
+.menu-container ul {
     display: flex;
 }
 
-.menu-items li {
+.menu-container ul li {
     list-style: none;
     margin: 0px 10px;
     padding: 10px;
     font-family: "Nunito", sans-serif;
     font-weight: 700;
+    font-size: 16px;
 }
 
-.menu-items li a {
+.menu-container ul li a {
     color: var(--color-light);
 }
+
+.hero {
+    width: var(--width-full);
+    min-height: 700px;
+    height: auto;
+    background-image: url("../assets/Hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.hero-content h1 {
+    font-family: "Knewave", sans-serif;
+    font-weight: 900;
+    font-size: 96px;
+    text-transform: uppercase;
+    color: var(--color-dark);
+    -webkit-text-stroke: 16px var(--color-light);
+    paint-order: stroke fill;
+    text-shadow: 0px 0px 14px #000;
+}
+
+.hero-content h2 {
+    font-family: "Nunito", sans-serif;
+    font-weight: 900;
+    font-size: 24px;
+    color: var(--color-dark);
+}
+
+.hero-button {
+    padding: 10px;
+    background-color: var(--background-color);
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.hero-button a {
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    color: var(--color-dark);
+}
+
