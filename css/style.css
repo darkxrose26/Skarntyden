@@ -300,3 +300,43 @@ body {
     font-size: 16px;
 }
 
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    font-family: "dejavu-sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    background-color: var(--primary-color);
+    color: var(--color-light);
+}
+
+.footer-content {
+    padding: 10px;
+    display: flex;
+    width: var(--width-12col);
+}
+
+.footer-left {
+    width: 50%;
+}
+
+.footer-logo {
+    margin: 10px 0px;
+}
+
+.socials {
+    margin: 10px 0px;
+}
+
+.footer-right {
+    width: 50%;
+    text-align: right;
+}
+
+.footer-right p {
+    margin: 10px 0px;
+}
+
