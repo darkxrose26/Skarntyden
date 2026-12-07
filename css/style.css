@@ -20,6 +20,8 @@
 
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 /* Knewave - Title font
@@ -40,4 +42,25 @@ body {
     width: var(--width-full);
     grid-template-rows: auto;
     gap: var(--grid-gap);
+}
+
+.menu {
+    width: var(--width-full);
+    background-color: var(--primary-color);
+}
+
+.menu-items {
+    display: flex;
+}
+
+.menu-items li {
+    list-style: none;
+    margin: 0px 10px;
+    padding: 10px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
+}
+
+.menu-items li a {
+    color: var(--color-light);
 }
