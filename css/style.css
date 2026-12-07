@@ -47,7 +47,8 @@ body {
 .navigation {
     display: flex;
     width: var(--width-full);
-    justify-content: center;
+    height: 68px;
+    justify-content: space-evenly;
     align-items: center;
     background-color: var(--primary-color);
 }
@@ -62,7 +63,6 @@ body {
 
 .menu-container ul li {
     list-style: none;
-    margin: 0px 10px;
     padding: 10px;
     font-family: "Nunito", sans-serif;
     font-weight: 700;
@@ -73,6 +73,7 @@ body {
     color: var(--color-light);
 }
 
+/* Hero */
 .hero {
     width: var(--width-full);
     min-height: 700px;
@@ -104,7 +105,7 @@ body {
 .hero-content h2 {
     font-family: "Nunito", sans-serif;
     font-weight: 900;
-    font-size: 24px;
+    font-size: 32px;
     color: var(--color-dark);
 }
 
@@ -113,7 +114,7 @@ body {
     background-color: var(--background-color);
     border: none;
     border-radius: 5px;
-    margin: 10px;
+    margin: 20px 15px;
 }
 
 .hero-button a {
@@ -122,5 +123,37 @@ body {
     font-size: 14px;
     text-decoration: none;
     color: var(--color-dark);
+}
+
+/* About Play */
+.about-play {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    width: var(--width-12col);
+    justify-content: center;
+    margin: 60px auto;
+    padding: 10px;
+}
+
+.about-play-text {
+    grid-column: 1 / span 5;
+    margin-top: 60px;
+}
+
+.about-play-text h3 {
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: var(--color-dark);
+}
+
+.about-play-text p {
+    font-family: "dejavu-sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.about-play-robin {
+    grid-column: 7 / span 6;
 }
 
