@@ -43,10 +43,32 @@ html {
     scroll-padding-top: 68px;
 }
 
+main {
+    padding-top: 68px;
+}
+
+
 .container {
     display: grid;
     width: var(--width-full);
     grid-template-rows: auto;
+}
+
+/* Illustrator color classes for logo */
+.cls-5 {
+    fill: #45593c
+}
+
+.cls-7 {
+    fill: #231f20
+}
+
+.cls-10 {
+    fill: #838e39
+}
+
+.cls-11 {
+    fill: #6d8d3b
 }
 
 /* Navigation */
@@ -96,6 +118,7 @@ html {
 
 /* Hero */
 .hero {
+    display: grid;
     width: var(--width-full);
     min-height: 700px;
     height: auto;
@@ -113,6 +136,7 @@ html {
 }
 
 .hero-content h1 {
+    display: flex;
     font-family: "Knewave", sans-serif;
     font-weight: 900;
     font-size: 96px;
@@ -216,7 +240,7 @@ html {
     display: flex;
     align-items: center;
     width: 100%;
-    
+
     background-color: var(--primary-color);
     color: var(--color-light);
     padding: 10px;
@@ -406,4 +430,3 @@ html {
 .footer-right p {
     margin: 10px 0px;
 }
-
