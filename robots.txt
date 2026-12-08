@@ -6,4 +6,3 @@ Disallow:
 User-agent: *
 Disallow: 
 Disallow: /cgi-bin/
-Sitemap: https://darkxrose26.github.io/Skarntyden/
