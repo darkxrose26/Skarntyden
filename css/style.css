@@ -61,7 +61,15 @@ body {
     display: flex;
 }
 
+.logo svg {
+    display: block;
+    height: auto;
+    width: 50px;
+}
+
 .menu-container ul li {
+    display: flex;
+    align-items: center;
     list-style: none;
     padding: 10px;
     font-family: "Nunito", sans-serif;
@@ -155,6 +163,11 @@ body {
 
 .about-play-robin {
     grid-column: 7 / span 6;
+}
+
+.robin-image img {
+    width: 100%;
+    height: fit-content;
 }
 
 /* Information */
