@@ -88,7 +88,7 @@ body {
     height: auto;
     background-image: url("../assets/Hero.jpg");
     background-size: cover;
-    background-position: center;
+    background-position: center 60%;
 }
 
 .hero-content {
@@ -128,7 +128,7 @@ body {
 .hero-button a {
     font-family: "Nunito", sans-serif;
     font-weight: 700;
-    font-size: 14px;
+    font-size: 18px;
     text-decoration: none;
     color: var(--color-dark);
 }
