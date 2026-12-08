@@ -380,6 +380,7 @@ html {
 
 .footer-left {
     width: 50%;
+    border-right: 2px solid var(--color-light);
 }
 
 .footer-logo {
