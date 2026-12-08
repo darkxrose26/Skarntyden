@@ -232,7 +232,7 @@ body {
     display: flex;
     justify-content: center;
     width: var(--width-full);
-    background-image: url("../assets/Musikhuset.jpg");
+    background-image: url("../assets/Musikhuset.avif");
     background-size: cover;
     background-position: center;
     height: 600px;
