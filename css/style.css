@@ -120,7 +120,7 @@ main {
 .hero {
     display: grid;
     width: var(--width-full);
-    min-height: 700px;
+    min-height: 70vh;
     height: auto;
     background-image: url("../assets/Hero.jpg");
     background-size: cover;
@@ -429,4 +429,58 @@ main {
 
 .footer-right p {
     margin: 10px 0px;
+}
+
+@media only screen and (max-width: 640px) {
+    :root {
+        --width-12col: 100%
+    }
+
+    /* Hero */
+    .hero-content h1 {
+        font-size: 64px;
+    }
+
+    .hero-content h2 {
+        font-size: 24px;
+    }
+
+    /* About Play */
+    .about-play {
+        display: flex;
+        flex-direction: column;
+        margin: 20px;
+        width: fit-content;
+    }
+
+    .robin-image {
+        margin: 80px;
+        scale: 120%;
+    }
+
+    /* Information */
+    .information-card-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Tickets */
+    .tickets-box {
+        grid-column: 2 / span 8;
+        width: fit-content;
+    }
+
+    /* About us */
+    .arrow-icon {
+        display: none;
+    }
+
+    .about-us-text {
+        width: fit-content;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 20px;
+    }
 }
